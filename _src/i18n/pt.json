@@ -1,0 +1,32 @@
+{
+  "name": "Português",
+  "og_locale": "pt_PT",
+  "map_lang": "pt-PT",
+  "title": "Ozan Teknik – Canalizador | Balçova, Esmirna",
+  "description": "Canalizações, aquecimento geotérmico, aquecimento central, desentupimentos e remodelação de casas de banho e cozinhas em Balçova, Esmirna. Contacte-nos todos os dias, das 8h00 às 19h00.",
+  "keywords": "canalizador, canalizações, aquecimento geotérmico, reparações, aquecimento central, remodelação de casa de banho, remodelação de cozinha, desentupimentos, Balçova, Esmirna",
+  "image_alt": "A loja da Ozan Teknik em Balçova, Esmirna",
+  "badge": "Canalizações",
+  "place": "Balçova, Esmirna",
+  "country": "Turquia",
+  "tagline": "Precisa de um canalizador em Esmirna, na Turquia? O Sr.\u00a0Yağcı está aqui para resolver qualquer problema de canalização, cozinha, casa de banho ou jardim.",
+  "hours_short": "Todos os dias, 8h00 – 19h00",
+  "services_heading": "Os nossos serviços",
+  "services": [
+    "Instalações de canalização",
+    "Aquecimento geotérmico",
+    "Reparação de avarias de canalização",
+    "Aquecimento central",
+    "Remodelação de casas de banho",
+    "Remodelação de cozinhas",
+    "Desentupimentos"
+  ],
+  "contact_heading": "Contactos",
+  "phone_label": "Telefone",
+  "hours_note": "Pode contactar-nos por telefone ou WhatsApp todos os dias, das 8h00 às 19h00.",
+  "location_heading": "Como chegar",
+  "map_title": "Ozan Teknik no Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Esmirna",
+  "credit": "Soluções web e de software para empresas:",
+  "language_label": "Idioma"
+}

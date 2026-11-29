@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<!-- {{generated_note}} -->
+<html lang="{{lang}}">
+
+<head>
+	<meta charset="utf-8">
+	<!-- Google tag -->
+	<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N3GXDLXL"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+	</script>
+	<meta name="keywords"
+		  content="{{keywords}}">
+	<meta name="description" content="{{description}}">
+	<meta name="author" content="Mustafa Tufan">
+	<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<link rel="canonical" href="{{url}}">
+{{alternates}}
+
+	<!-- Geo -->
+	<meta name="geo.region" content="TR-35">
+	<meta name="geo.placename" content="Balçova, İzmir">
+	<meta name="geo.position" content="38.3945523;27.059847400000002">
+	<meta name="ICBM" content="38.3945523, 27.059847400000002">
+
+	<!-- Open Graph -->
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="{{url}}">
+	<meta property="og:title" content="{{title}}">
+	<meta property="og:description" content="{{og_description}}">
+	<meta property="og:image" content="https://ozanteknik.com/ozanteknik.png">
+	<meta property="og:image:width" content="1195">
+	<meta property="og:image:height" content="896">
+	<meta property="og:image:alt" content="{{image_alt}}">
+	<meta property="og:locale" content="{{og_locale}}">
+
+	<!-- Twitter Card -->
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="{{title}}">
+	<meta name="twitter:description" content="{{og_description}}">
+	<meta name="twitter:image" content="https://ozanteknik.com/ozanteknik.png">
+
+	<!-- Theme color & manifest -->
+	<meta name="theme-color" content="#1a1a1a">
+	<link rel="manifest" href="/manifest.json">
+
+	<!-- Icons -->
+	<link rel="icon" href="/favicon.ico" sizes="32x32">
+	<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+	<!-- Preconnect hints -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preconnect" href="https://stackpath.bootstrapcdn.com">
+	<link rel="preconnect" href="https://use.fontawesome.com">
+
+	<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/css/bootstrap.min.css"
+		  integrity="sha384-GJzZqFGwb1QTTN6wy59ffF1BuGJpLSa9DkKMp0DgiMDm4iYMj70gZWKYbI706tWS" crossorigin="anonymous">
+	<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css"
+		  integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
+	<link href="{{fonts_href}}" rel="stylesheet">
+	<title>{{title}}</title>
+	<style>
+		body {
+			font-family: {{font_body}};
+			background-color: #f2f2f2;
+			color: #333;
+			margin: 0;
+		}
+
+		/* Hero */
+		.hero {
+			background: linear-gradient(135deg, #1a1a1a 0%, #3a3a3a 100%);
+			color: white;
+			position: relative;
+			padding: 60px 0 44px;
+			text-align: center;
+			margin-bottom: 40px;
+		}
+		.hero h1 {
+			font-family: 'Montserrat', sans-serif;
+			font-weight: 900;
+			font-size: 3.8rem;
+			letter-spacing: 0.033em;
+			margin-bottom: 4px;
+			line-height: 1;
+			text-transform: uppercase;
+			white-space: nowrap;
+		}
+		.hero h1 i {
+			color: #e87820;
+			margin-right: 0.16em;
+		}
+		.sihhi-badge {
+			display: inline-block;
+			background: #c0392b;
+			color: white;
+			font-family: {{font_display}};
+			text-transform: uppercase;
+			font-size: 1.5rem;
+			letter-spacing: 5px;
+			padding: 4px 22px;
+			margin: 10px 0 16px;
+		}
+		.hero .tagline {
+			max-width: 36em;
+			margin: 0 auto 14px;
+			font-size: 1.05rem;
+			line-height: 1.5;
+			text-wrap: balance;
+		}
+		.hero .subtitle {
+			font-size: 0.95rem;
+			opacity: 0.7;
+			margin-bottom: 0;
+			letter-spacing: 1px;
+		}
+		.hero .badge-hours {
+			display: inline-block;
+			background: rgba(255, 255, 255, 0.12);
+			border: 1px solid rgba(255, 255, 255, 0.25);
+			padding: 6px 18px;
+			border-radius: 20px;
+			font-size: 0.85rem;
+			margin-top: 14px;
+		}
+		.hero .badge-hours i {
+			margin-right: 6px;
+		}
+
+		/* Language menu */
+		.lang-menu {
+			position: absolute;
+			top: 12px;
+			right: 15px;
+			z-index: 10;
+			font-size: 0.85rem;
+			text-align: left;
+		}
+		.lang-menu summary {
+			display: flex;
+			align-items: center;
+			gap: 7px;
+			list-style: none;
+			cursor: pointer;
+			background: rgba(255, 255, 255, 0.12);
+			border: 1px solid rgba(255, 255, 255, 0.25);
+			border-radius: 20px;
+			padding: 5px 14px;
+		}
+		.lang-menu summary::-webkit-details-marker {
+			display: none;
+		}
+		.lang-list {
+			position: absolute;
+			top: calc(100% + 8px);
+			right: 0;
+			width: 420px;
+			max-width: calc(100vw - 30px);
+			display: grid;
+			grid-template-columns: repeat(3, 1fr);
+			gap: 2px;
+			margin: 0;
+			padding: 8px;
+			list-style: none;
+			background: white;
+			border-radius: 12px;
+			box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+			/* One typeface for every script: the page fonts cover only some of them */
+			font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+			font-size: 0.9rem;
+		}
+		.lang-list a {
+			display: block;
+			padding: 7px 10px;
+			border-radius: 6px;
+			color: #333;
+			white-space: nowrap;
+		}
+		/* Flags have different proportions; every one is drawn in the same 3:2 box */
+		.flag {
+			flex: none;
+			width: 21px;
+			height: 14px;
+			box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+		}
+		.lang-list .flag {
+			margin-right: 8px;
+			vertical-align: -1px;
+		}
+		.lang-list a:hover {
+			background: #f2f2f2;
+			text-decoration: none;
+		}
+		.lang-list a[aria-current] {
+			color: #c0392b;
+			font-weight: 600;
+		}
+
+		/* Cards */
+		.card {
+			border: none;
+			border-radius: 12px;
+			box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+		}
+		.card-header {
+			border-radius: 12px 12px 0 0 !important;
+			background: #222222;
+			color: white;
+			font-weight: 600;
+			font-size: 1.05rem;
+			padding: 14px 20px;
+			border: none;
+		}
+		.card-body {
+			padding: 24px;
+			background: white;
+			border-radius: 0 0 12px 12px;
+		}
+
+		/* Services */
+		.service-item {
+			display: flex;
+			align-items: center;
+			padding: 10px 0;
+			border-bottom: 1px solid #f0f0f0;
+			font-size: 0.95rem;
+		}
+		.service-item:last-child {
+			border-bottom: none;
+		}
+		.service-item i {
+			width: 32px;
+			color: #c0392b;
+			font-size: 1rem;
+		}
+
+		/* Contact */
+		.hours-box {
+			background: #f8f9fa;
+			border-left: 4px solid #c0392b;
+			padding: 12px 16px;
+			border-radius: 0 8px 8px 0;
+			margin-top: 20px;
+			font-size: 0.88rem;
+			color: #555;
+			line-height: 1.5;
+		}
+		.hours-box i {
+			margin-right: 6px;
+			color: #c0392b;
+		}
+		.contact-name {
+			font-weight: 600;
+			font-size: 0.95rem;
+			margin-bottom: 16px;
+			color: #333;
+		}
+		.contact-name i {
+			color: #c0392b;
+			margin-right: 6px;
+		}
+		.whatsapp-btn {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 10px;
+			background: #25d366;
+			color: #1a1a1a;
+			padding: 12px 8px;
+			border-radius: 8px;
+			text-decoration: none;
+			font-weight: 600;
+			font-size: 1rem;
+			white-space: nowrap;
+			transition: background 0.2s;
+		}
+		.whatsapp-btn:hover {
+			background: #1ebe5d;
+			color: #1a1a1a;
+			text-decoration: none;
+		}
+		.whatsapp-btn i,
+		.tel-btn i {
+			width: 1.4rem;
+			text-align: center;
+		}
+		.whatsapp-btn i {
+			font-size: 1.3rem;
+		}
+		.tel-btn {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 10px;
+			background: #222222;
+			color: white;
+			margin-top: 12px;
+			padding: 12px 8px;
+			border-radius: 8px;
+			text-decoration: none;
+			font-weight: 600;
+			font-size: 1rem;
+			white-space: nowrap;
+			transition: background 0.2s;
+		}
+		.tel-btn:hover {
+			background: #c0392b;
+			color: white;
+			text-decoration: none;
+		}
+
+		/* Location */
+		address.address-text {
+			font-style: normal;
+		}
+		.address-text {
+			color: #555;
+			font-size: 0.9rem;
+			margin-bottom: 16px;
+			line-height: 1.6;
+		}
+		.address-text i {
+			color: #c0392b;
+			margin-right: 6px;
+		}
+		.map-wrapper {
+			border-radius: 8px;
+			overflow: hidden;
+		}
+		.map-wrapper iframe {
+			display: block;
+		}
+
+		/* h2 inside card headers — reset size to match design */
+		.card-heading {
+			font-family: {{font_display}};
+			text-transform: uppercase;
+			font-size: 1.3rem;
+			font-weight: 400;
+			letter-spacing: 2px;
+			margin: 0;
+			display: inline;
+		}
+		.card-heading i {
+			color: #c0392b;
+			margin-right: 8px;
+		}
+
+		/* Footer */
+		footer {
+			text-align: center;
+			padding: 28px;
+			color: #6b6b6b;
+			font-size: 0.82rem;
+			margin-top: 20px;
+		}
+		.footer-credit {
+			margin-top: 6px;
+		}
+		.footer-credit a {
+			color: inherit;
+			text-decoration: underline;
+		}
+		.footer-credit a:hover {
+			color: #333;
+		}
+
+		/* Small screens */
+		@media (max-width: 639.98px) {
+			/* Keep the name on one line: 9.5vw equals 3.8rem at 640px */
+			.hero h1 {
+				font-size: 9.5vw;
+			}
+		}
+		@media (max-width: 767.98px) {
+			/* Cards are one per row here: contact goes first so the call buttons are on the first screen */
+			.card-contact {
+				order: -1;
+			}
+		}
+		@media (max-width: 575.98px) {
+			.hero {
+				padding: 56px 0 36px;
+				margin-bottom: 24px;
+			}
+			.hero .tagline {
+				font-size: 0.95rem;
+			}
+			.lang-list {
+				grid-template-columns: repeat(2, 1fr);
+			}
+		}
+		@media (max-width: 575.98px) {
+			/* Trade labels that are long in some languages (class set by build.py) */
+			.sihhi-badge-long {
+				font-size: 1.3rem;
+				letter-spacing: 3px;
+				padding: 4px 16px;
+			}
+		}
+		@media (max-width: 359.98px) {
+			.hero .badge-hours {
+				font-size: 0.78rem;
+				padding: 6px 14px;
+			}
+			.lang-list {
+				font-size: 0.85rem;
+			}
+			.lang-list a {
+				padding: 7px 6px;
+			}
+			.lang-list .flag {
+				margin-right: 6px;
+			}
+		}
+	</style>
+</head>
+
+<body>
+
+<!-- Hero -->
+<div class="hero">
+	<details class="lang-menu">
+		<summary aria-label="{{language_label}}: {{name}}">{{flag}}{{name}}<i class="fas fa-angle-down" aria-hidden="true"></i></summary>
+		<ul class="lang-list">
+{{lang_list}}
+		</ul>
+	</details>
+	<div class="container">
+		<h1><i class="fas fa-cog"></i>OZAN TEKNİK</h1>
+		<div class="sihhi-badge{{badge_class}}">{{badge}}</div>{{tagline_html}}
+		<p class="subtitle">{{place}}{{country_suffix}}</p>
+		<span class="badge-hours"><i class="far fa-clock"></i>{{hours_short}}</span>
+	</div>
+</div>
+
+<!-- Cards -->
+<div class="container pb-4">
+	<div class="card-deck">
+
+		<!-- Services -->
+		<div class="card mb-4" style="min-width:250px;">
+			<div class="card-header">
+				<h2 class="card-heading"><i class="fas fa-tools"></i>{{services_heading}}</h2>
+			</div>
+			<div class="card-body">
+{{services_html}}
+			</div>
+		</div>
+
+		<!-- Contact -->
+		<div class="card card-contact mb-4" style="min-width:250px;">
+			<div class="card-header">
+				<h2 class="card-heading"><i class="fas fa-phone"></i>{{contact_heading}}</h2>
+			</div>
+			<div class="card-body">
+				<p class="contact-name"><i class="fas fa-user"></i>Mehmet Yağcı</p>
+				<a href="https://wa.me/905544491807" class="whatsapp-btn" aria-label="WhatsApp: +90 554 449 18 07">
+					<i class="fab fa-whatsapp" aria-hidden="true"></i>+90 (554) 449 18 07
+				</a>
+				<a href="tel:+905544491807" class="tel-btn" aria-label="{{phone_label}}: +90 554 449 18 07">
+					<i class="fas fa-phone" aria-hidden="true"></i>+90 (554) 449 18 07
+				</a>
+				<div class="hours-box">
+					<i class="far fa-clock"></i>{{hours_note}}
+				</div>
+			</div>
+		</div>
+
+		<!-- Location -->
+		<div class="card mb-4" style="min-width:250px;">
+			<div class="card-header">
+				<h2 class="card-heading"><i class="fas fa-map-marker-alt"></i>{{location_heading}}</h2>
+			</div>
+			<div class="card-body">
+				<address class="address-text">
+					<i class="fas fa-map-marker-alt"></i>
+					Eğitim Mahallesi, Ertuğrul Gazi Sokak, No: 12/B, 35333<br>Balçova, İzmir{{country_suffix}}
+				</address>
+				<div class="map-wrapper">
+					<iframe title="{{map_title}}" width="100%" height="220" frameborder="0"
+						src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3127.030133792131!2d27.059847400000002!3d38.3945523!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14bbdd277f9cef31%3A0xd2cb2f3c743f3772!2sOzan%20Teknik%20S%C4%B1hhi%20Tesisat!5e0!3m2!1s{{map_lang}}!2str!4v1772104348760!5m2!1s{{map_lang}}!2str"
+						style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+					</iframe>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+<footer>
+	&copy; 2025 {{footer}}{{country_suffix}}
+	<div class="footer-credit">{{credit}} <a href="https://mustafatufan.com.tr/">mustafatufan.com.tr</a></div>
+</footer>
+
+<!-- LocalBusiness structured data -->
+<script type="application/ld+json">
+{{jsonld}}
+</script>
+
+<script>
+	// Close the language menu on a click outside it
+	document.addEventListener('click', function (e) {
+		var menu = document.querySelector('.lang-menu');
+		if (menu.open && !menu.contains(e.target)) menu.open = false;
+	});
+</script>
+
+<script defer src="https://code.jquery.com/jquery-3.3.1.slim.min.js"
+		integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo"
+		crossorigin="anonymous"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.6/umd/popper.min.js"
+		integrity="sha384-wHAiFfRlMFy6i5SRaxvfOCifBUQy1xHdJ/yoi7FRNXMRBu5WHdZYu1hA6ZOblgut"
+		crossorigin="anonymous"></script>
+<script defer src="https://stackpath.bootstrapcdn.com/bootstrap/4.2.1/js/bootstrap.min.js"
+		integrity="sha384-B0UglyR+jN6CkvvICOB2joaf5I4l3gm9GU6Hc1og6Ls7i6U/mkkaduKaBhlAXv9k"
+		crossorigin="anonymous"></script>
+</body>
+
+</html>

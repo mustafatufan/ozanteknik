@@ -1,0 +1,32 @@
+{
+  "name": "Español",
+  "og_locale": "es_ES",
+  "map_lang": "es",
+  "title": "Ozan Teknik – Fontanero | Balçova, Esmirna",
+  "description": "Fontanería, calefacción geotérmica, calefacción individual, reformas de baños y cocinas, y desatascos en Balçova, Esmirna. Llámenos o escríbanos cualquier día de 8:00 a 19:00.",
+  "keywords": "fontanero, fontanería, calefacción geotérmica, averías, calefacción individual, reforma de baño, reforma de cocina, desatascos, Balçova, Esmirna",
+  "image_alt": "La tienda de Ozan Teknik en Balçova, Esmirna",
+  "badge": "Fontanería",
+  "place": "Balçova, Esmirna",
+  "country": "Turquía",
+  "tagline": "¿Necesita un fontanero en Esmirna, Turquía? El Sr.\u00a0Yağcı está aquí para solucionar cualquier problema de fontanería, cocina, baño o jardín.",
+  "hours_short": "Todos los días, 8:00 – 19:00",
+  "services_heading": "Nuestros servicios",
+  "services": [
+    "Instalaciones de fontanería",
+    "Calefacción geotérmica",
+    "Reparación de averías de fontanería",
+    "Calefacción individual",
+    "Reformas de baños",
+    "Reformas de cocinas",
+    "Desatascos"
+  ],
+  "contact_heading": "Contacto",
+  "phone_label": "Teléfono",
+  "hours_note": "Puede contactarnos por teléfono o WhatsApp todos los días de 8:00 a 19:00.",
+  "location_heading": "Cómo llegar",
+  "map_title": "Ozan Teknik en Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Esmirna",
+  "credit": "Soluciones web y de software para empresas:",
+  "language_label": "Idioma"
+}

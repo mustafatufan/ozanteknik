@@ -1,0 +1,32 @@
+{
+  "name": "Eesti",
+  "og_locale": "et_EE",
+  "map_lang": "et",
+  "title": "Ozan Teknik – torutööd | Balçova, İzmir",
+  "description": "Sanitaartehnilised tööd, geotermiline küte, korteripõhine keskküte, vannitoa ja köögi remont ning kanalisatsiooni ummistuste likvideerimine İzmiris Balçovas. Oleme kättesaadavad iga päev kell 8–19.",
+  "keywords": "torulukksepp, torutööd, sanitaartehnilised tööd, geotermiline küte, rikete kõrvaldamine, keskküte, vannitoa remont, köögi remont, kanalisatsiooni ummistus, Balçova, İzmir",
+  "image_alt": "Ozan Tekniki kauplus İzmiris Balçovas",
+  "badge": "Torutööd",
+  "place": "Balçova, İzmir",
+  "country": "Türgi",
+  "tagline": "Vajate torumeest Türgis İzmiris? Härra\u00a0Yağcı lahendab kõik torustiku, köögi, vannitoa ja aiaga seotud probleemid.",
+  "hours_short": "Iga päev kell 8–19",
+  "services_heading": "Teenused",
+  "services": [
+    "Sanitaartehnilised tööd",
+    "Geotermiline küte",
+    "Torustike rikete kõrvaldamine",
+    "Korteripõhine keskküte",
+    "Vannitoa remont",
+    "Köögi remont",
+    "Kanalisatsiooni ummistuste likvideerimine"
+  ],
+  "contact_heading": "Kontakt",
+  "phone_label": "Telefon",
+  "hours_note": "Oleme telefoni ja WhatsAppi teel kättesaadavad iga päev kell 8–19.",
+  "location_heading": "Asukoht",
+  "map_title": "Ozan Teknik Google Mapsis",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, İzmir",
+  "credit": "Veebi- ja tarkvaralahendused ettevõtetele:",
+  "language_label": "Keel"
+}

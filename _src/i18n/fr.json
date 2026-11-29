@@ -1,0 +1,32 @@
+{
+  "name": "Français",
+  "og_locale": "fr_FR",
+  "map_lang": "fr",
+  "title": "Ozan Teknik – Plombier | Balçova, Izmir",
+  "description": "Plomberie, chauffage géothermique, chauffage central individuel, rénovation de salles de bain et de cuisines, débouchage de canalisations à Balçova, Izmir. Joignable tous les jours de 8\u00a0h à 19\u00a0h.",
+  "keywords": "plombier, plomberie, chauffage géothermique, dépannage, chauffage central individuel, rénovation de salle de bain, rénovation de cuisine, débouchage de canalisations, Balçova, Izmir",
+  "image_alt": "La boutique Ozan Teknik à Balçova, Izmir",
+  "badge": "Plomberie",
+  "place": "Balçova, Izmir",
+  "country": "Turquie",
+  "tagline": "Besoin d'un plombier à Izmir, en Turquie\u00a0? M.\u00a0Yağcı est là pour régler tous vos problèmes de plomberie, de cuisine, de salle de bain ou de jardin.",
+  "hours_short": "Tous les jours, 8\u00a0h – 19\u00a0h",
+  "services_heading": "Nos services",
+  "services": [
+    "Installations de plomberie",
+    "Chauffage géothermique",
+    "Dépannage de plomberie",
+    "Chauffage central individuel",
+    "Rénovation de salles de bain",
+    "Rénovation de cuisines",
+    "Débouchage de canalisations"
+  ],
+  "contact_heading": "Contact",
+  "phone_label": "Téléphone",
+  "hours_note": "Vous pouvez nous joindre tous les jours de 8\u00a0h à 19\u00a0h, par téléphone ou sur WhatsApp.",
+  "location_heading": "Accès",
+  "map_title": "Ozan Teknik sur Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Solutions web et logicielles pour les entreprises\u00a0:",
+  "language_label": "Langue"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Magyar",
+  "og_locale": "hu_HU",
+  "map_lang": "hu",
+  "title": "Ozan Teknik – vízszerelő | Balçova, Izmir",
+  "description": "Vízszerelés, geotermikus fűtés, etázsfűtés, fürdőszoba- és konyhafelújítás, valamint duguláselhárítás Izmir Balçova kerületében. Mindennap 8 és 19 óra között elérhetők vagyunk.",
+  "keywords": "vízszerelő, vízszerelés, geotermikus fűtés, hibaelhárítás, etázsfűtés, cirkófűtés, fürdőszoba-felújítás, konyhafelújítás, duguláselhárítás, Balçova, Izmir",
+  "image_alt": "Az Ozan Teknik üzlete Izmir Balçova kerületében",
+  "badge": "Vízszerelés",
+  "place": "Balçova, Izmir",
+  "country": "Törökország",
+  "tagline": "Vízszerelőre van szüksége a törökországi Izmirben? Yağcı\u00a0úr megold minden problémát, legyen szó vízvezetékről, konyháról, fürdőszobáról vagy kertről.",
+  "hours_short": "Mindennap 8:00–19:00",
+  "services_heading": "Szolgáltatásaink",
+  "services": [
+    "Vízszerelés",
+    "Geotermikus fűtés",
+    "Vízszerelési hibaelhárítás",
+    "Etázsfűtés",
+    "Fürdőszoba-felújítás",
+    "Konyhafelújítás",
+    "Duguláselhárítás"
+  ],
+  "contact_heading": "Kapcsolat",
+  "phone_label": "Telefon",
+  "hours_note": "Mindennap 8 és 19 óra között elérhetők vagyunk telefonon és WhatsAppon.",
+  "location_heading": "Megközelítés",
+  "map_title": "Az Ozan Teknik a Google Térképen",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Webes és szoftveres megoldások vállalkozásoknak:",
+  "language_label": "Nyelv"
+}

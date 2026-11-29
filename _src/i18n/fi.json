@@ -1,0 +1,32 @@
+{
+  "name": "Suomi",
+  "og_locale": "fi_FI",
+  "map_lang": "fi",
+  "title": "Ozan Teknik – putkiliike | Balçova, Izmir",
+  "description": "Putkiasennukset, geoterminen lämmitys, huoneistokohtainen lämmitys, kylpyhuone- ja keittiöremontit sekä viemärien avaukset Izmirin Balçovassa. Tavoitat meidät joka päivä klo 8–19.",
+  "keywords": "putkimies, putkiliike, putkityöt, LVI, geoterminen lämmitys, vikakorjaukset, keskuslämmitys, kylpyhuoneremontti, keittiöremontti, viemärin avaus, Balçova, Izmir",
+  "image_alt": "Ozan Teknikin liike Izmirin Balçovassa",
+  "badge": "Putkiliike",
+  "place": "Balçova, Izmir",
+  "country": "Turkki",
+  "tagline": "Tarvitsetko putkimiestä Turkin Izmirissä? Mehmet\u00a0Yağcı hoitaa kaikki putkiin, keittiöön, kylpyhuoneeseen ja puutarhaan liittyvät ongelmat.",
+  "hours_short": "Joka päivä klo 8–19",
+  "services_heading": "Palvelumme",
+  "services": [
+    "Putkiasennukset",
+    "Geoterminen lämmitys",
+    "Putkistojen korjaukset",
+    "Huoneistokohtainen lämmitys",
+    "Kylpyhuoneremontit",
+    "Keittiöremontit",
+    "Viemärien avaukset"
+  ],
+  "contact_heading": "Yhteystiedot",
+  "phone_label": "Puhelin",
+  "hours_note": "Tavoitat meidät joka päivä klo 8–19 puhelimitse tai WhatsAppilla.",
+  "location_heading": "Sijainti",
+  "map_title": "Ozan Teknik Google Mapsissa",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Verkko- ja ohjelmistoratkaisut yrityksille:",
+  "language_label": "Kieli"
+}

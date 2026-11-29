@@ -1,0 +1,31 @@
+{
+  "name": "Türkçe",
+  "og_locale": "tr_TR",
+  "map_lang": "tr",
+  "title": "Ozan Teknik Sıhhi Tesisat | Balçova, İzmir",
+  "description": "İzmir Balçova'da sıhhi tesisat, jeotermal, kat kaloriferi, banyo ve mutfak tadilatı, kanalizasyon tıkanıklığı hizmetleri. Her gün 08:00–19:00 arası ulaşın.",
+  "og_description": "İzmir Balçova'da sıhhi tesisat, jeotermal, kat kaloriferi, banyo ve mutfak tadilatı, kanalizasyon tıkanıklığı hizmetleri. Her gün 08:00–19:00.",
+  "keywords": "sıhhi tesisat, jeotermal, arıza, kat kaloriferi, banyo tadilatı, mutfak tadilatı, kanalizasyon tıkanıklık işleri, Balçova, İzmir",
+  "image_alt": "Ozan Teknik Sıhhi Tesisat dükkânı, Balçova, İzmir",
+  "badge": "Sıhhi Tesisat",
+  "place": "Balçova, İzmir",
+  "hours_short": "Her gün 08:00–19:00",
+  "services_heading": "Hizmetlerimiz",
+  "services": [
+    "Sıhhi Tesisat",
+    "Jeotermal",
+    "Sıhhi Tesisat Arızaları",
+    "Kat Kaloriferi",
+    "Banyo Tadilatı",
+    "Mutfak Tadilatı",
+    "Kanalizasyon Tıkanıklığı"
+  ],
+  "contact_heading": "İletişim",
+  "phone_label": "Telefon",
+  "hours_note": "08:00–19:00 arasında her gün telefon ve WhatsApp'tan ulaşabilirsiniz.",
+  "location_heading": "Ulaşım",
+  "map_title": "Google Haritalar'da Ozan Teknik",
+  "footer": "Ozan Teknik Sıhhi Tesisat — Balçova, İzmir",
+  "credit": "İşletmeler için web ve yazılım çözümleri:",
+  "language_label": "Dil"
+}

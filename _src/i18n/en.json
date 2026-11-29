@@ -1,0 +1,32 @@
+{
+  "name": "English",
+  "og_locale": "en_GB",
+  "map_lang": "en",
+  "title": "Ozan Teknik – Plumber | Balçova, Izmir",
+  "description": "Plumbing, geothermal heating, central heating, bathroom and kitchen renovation, and drain unblocking in Balçova, Izmir. Call or message us any day between 8 am and 7 pm.",
+  "keywords": "plumber, plumbing, geothermal heating, plumbing repairs, central heating, bathroom renovation, kitchen renovation, blocked drains, Balçova, Izmir",
+  "image_alt": "The Ozan Teknik plumbing shop in Balçova, Izmir",
+  "badge": "Plumbing",
+  "place": "Balçova, Izmir",
+  "country": "Turkey",
+  "tagline": "Need a plumber in Izmir, Turkey? Mr\u00a0Yağcı is here to fix any problem with your plumbing, kitchen, bathroom or garden.",
+  "hours_short": "Every day, 8 am – 7 pm",
+  "services_heading": "Our services",
+  "services": [
+    "Plumbing installation",
+    "Geothermal heating",
+    "Plumbing repairs",
+    "Central heating",
+    "Bathroom renovation",
+    "Kitchen renovation",
+    "Drain unblocking"
+  ],
+  "contact_heading": "Contact",
+  "phone_label": "Phone",
+  "hours_note": "You can reach us by phone or WhatsApp every day between 8 am and 7 pm.",
+  "location_heading": "Find us",
+  "map_title": "Ozan Teknik on Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Web and software solutions for businesses:",
+  "language_label": "Language"
+}

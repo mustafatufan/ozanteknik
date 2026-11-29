@@ -1,0 +1,32 @@
+{
+  "name": "Slovenščina",
+  "og_locale": "sl_SI",
+  "map_lang": "sl",
+  "title": "Ozan Teknik – Vodovodar | Balçova, Izmir",
+  "description": "Vodovodne inštalacije, geotermalno ogrevanje, etažno ogrevanje, prenova kopalnic in kuhinj ter čiščenje zamašenih odtokov v četrti Balçova v Izmirju. Dosegljivi smo vsak dan od 8. do 19. ure.",
+  "keywords": "vodovodar, vodoinštalater, vodovodne inštalacije, geotermalno ogrevanje, odprava okvar, etažno ogrevanje, prenova kopalnice, prenova kuhinje, čiščenje odtokov, zamašen odtok, Balçova, Izmir",
+  "image_alt": "Trgovina Ozan Teknik v četrti Balçova v Izmirju",
+  "badge": "Vodoinštalaterstvo",
+  "place": "Balçova, Izmir",
+  "country": "Turčija",
+  "tagline": "Potrebujete vodovodarja v Izmirju v Turčiji? Gospod\u00a0Yağcı bo odpravil vsako težavo z vodovodno napeljavo, kuhinjo, kopalnico ali vrtom.",
+  "hours_short": "Vsak dan 8.00–19.00",
+  "services_heading": "Naše storitve",
+  "services": [
+    "Vodovodne inštalacije",
+    "Geotermalno ogrevanje",
+    "Popravila vodovodnih inštalacij",
+    "Etažno ogrevanje",
+    "Prenova kopalnic",
+    "Prenova kuhinj",
+    "Čiščenje zamašenih odtokov"
+  ],
+  "contact_heading": "Kontakt",
+  "phone_label": "Telefon",
+  "hours_note": "Dosegljivi smo vsak dan od 8. do 19. ure po telefonu ali prek WhatsAppa.",
+  "location_heading": "Kje smo",
+  "map_title": "Ozan Teknik v Google Zemljevidih",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Spletne in programske rešitve za podjetja:",
+  "language_label": "Jezik"
+}

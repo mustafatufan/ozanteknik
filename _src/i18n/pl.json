@@ -1,0 +1,32 @@
+{
+  "name": "Polski",
+  "og_locale": "pl_PL",
+  "map_lang": "pl",
+  "title": "Ozan Teknik – Hydraulik | Balçova, Izmir",
+  "description": "Instalacje wodno-kanalizacyjne, ogrzewanie geotermalne, ogrzewanie etażowe, remonty łazienek i kuchni oraz udrażnianie kanalizacji w dzielnicy Balçova w Izmirze. Jesteśmy dostępni codziennie od 8:00 do 19:00.",
+  "keywords": "hydraulik, usługi hydrauliczne, instalacje wodno-kanalizacyjne, ogrzewanie geotermalne, usuwanie awarii, ogrzewanie etażowe, remont łazienki, remont kuchni, udrażnianie kanalizacji, Balçova, Izmir",
+  "image_alt": "Sklep Ozan Teknik w dzielnicy Balçova w Izmirze",
+  "badge": "Hydraulik",
+  "place": "Balçova, Izmir",
+  "country": "Turcja",
+  "tagline": "Potrzebny hydraulik w Izmirze w Turcji? Pan\u00a0Yağcı rozwiąże każdy problem z hydrauliką, kuchnią, łazienką czy ogrodem.",
+  "hours_short": "Codziennie 8:00–19:00",
+  "services_heading": "Nasze usługi",
+  "services": [
+    "Instalacje wodno-kanalizacyjne",
+    "Ogrzewanie geotermalne",
+    "Usuwanie awarii hydraulicznych",
+    "Ogrzewanie etażowe",
+    "Remonty łazienek",
+    "Remonty kuchni",
+    "Udrażnianie kanalizacji"
+  ],
+  "contact_heading": "Kontakt",
+  "phone_label": "Telefon",
+  "hours_note": "Jesteśmy dostępni codziennie od 8:00 do 19:00 – telefonicznie i przez WhatsApp.",
+  "location_heading": "Dojazd",
+  "map_title": "Ozan Teknik w Mapach Google",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Rozwiązania internetowe i oprogramowanie dla firm:",
+  "language_label": "Język"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Gaeilge",
+  "og_locale": "ga_IE",
+  "map_lang": "en",
+  "title": "Ozan Teknik – Pluiméir | Balçova, Izmir",
+  "description": "Pluiméireacht, téamh geoiteirmeach, téamh lárnach, athchóiriú seomraí folctha agus cistineacha, agus glanadh draenacha blocáilte i mBalçova, Izmir. Déan teagmháil linn gach lá, 08:00 – 19:00.",
+  "keywords": "pluiméir, pluiméireacht, téamh geoiteirmeach, deisiúcháin, téamh lárnach, athchóiriú seomra folctha, athchóiriú cistine, draenacha blocáilte, Balçova, Izmir",
+  "image_alt": "Siopa Ozan Teknik i mBalçova, Izmir",
+  "badge": "Pluiméireacht",
+  "place": "Balçova, Izmir",
+  "country": "an Tuirc",
+  "tagline": "An bhfuil pluiméir uait in Izmir, sa Tuirc? Tá an tUasal\u00a0Yağcı anseo chun aon fhadhb a bhaineann le pluiméireacht, cistineacha, seomraí folctha nó gairdíní a réiteach.",
+  "hours_short": "Gach lá, 08:00 – 19:00",
+  "services_heading": "Ár seirbhísí",
+  "services": [
+    "Suiteáil pluiméireachta",
+    "Téamh geoiteirmeach",
+    "Deisiúcháin phluiméireachta",
+    "Téamh lárnach",
+    "Athchóiriú seomraí folctha",
+    "Athchóiriú cistineacha",
+    "Glanadh draenacha blocáilte"
+  ],
+  "contact_heading": "Teagmháil",
+  "phone_label": "Fón",
+  "hours_note": "Is féidir teagmháil a dhéanamh linn gach lá idir 08:00 agus 19:00, ar an bhfón nó ar WhatsApp.",
+  "location_heading": "Suíomh",
+  "map_title": "Ozan Teknik ar Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Suíomhanna gréasáin agus bogearraí do ghnólachtaí:",
+  "language_label": "Teanga"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Latviešu",
+  "og_locale": "lv_LV",
+  "map_lang": "lv",
+  "title": "Ozan Teknik – santehniķis | Balčova, Izmira",
+  "description": "Santehnikas darbi, ģeotermālā apkure, autonomā apkure, vannas istabu un virtuvju remonts, kanalizācijas aizsprostojumu likvidēšana Izmirā, Balčovā. Sazinieties ar mums katru dienu no plkst. 8.00 līdz 19.00.",
+  "keywords": "santehniķis, santehnikas darbi, ģeotermālā apkure, bojājumu novēršana, autonomā apkure, vannas istabas remonts, virtuves remonts, kanalizācijas tīrīšana, Balčova, Izmira",
+  "image_alt": "Veikals „Ozan Teknik” Izmirā, Balčovā",
+  "badge": "Santehnika",
+  "place": "Balčova, Izmira",
+  "country": "Turcija",
+  "tagline": "Vajadzīgs santehniķis Izmirā, Turcijā? Yağcı\u00a0kungs novērsīs jebkuru problēmu ar santehniku, virtuvi, vannas istabu vai dārzu.",
+  "hours_short": "Katru dienu 8.00–19.00",
+  "services_heading": "Pakalpojumi",
+  "services": [
+    "Santehnikas darbi",
+    "Ģeotermālā apkure",
+    "Santehnikas bojājumu novēršana",
+    "Autonomā apkure",
+    "Vannas istabu remonts",
+    "Virtuvju remonts",
+    "Kanalizācijas aizsprostojumu likvidēšana"
+  ],
+  "contact_heading": "Kontakti",
+  "phone_label": "Tālrunis",
+  "hours_note": "Ar mums var sazināties katru dienu no plkst. 8.00 līdz 19.00 pa tālruni vai lietotnē „WhatsApp”.",
+  "location_heading": "Kā mūs atrast",
+  "map_title": "„Ozan Teknik” Google kartēs",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balčova, Izmira",
+  "credit": "Tīmekļa un programmatūras risinājumi uzņēmumiem:",
+  "language_label": "Valoda"
+}

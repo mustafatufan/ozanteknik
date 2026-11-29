@@ -1,0 +1,32 @@
+{
+  "name": "Svenska",
+  "og_locale": "sv_SE",
+  "map_lang": "sv",
+  "title": "Ozan Teknik – VVS | Balçova, Izmir",
+  "description": "VVS-installationer, geotermisk värme, centralvärme, badrums- och köksrenovering samt avloppsrensning i Balçova, Izmir. Kontakta oss alla dagar kl. 8–19.",
+  "keywords": "rörmokare, vvs, vvs-installationer, geotermisk värme, vvs-reparationer, centralvärme, badrumsrenovering, köksrenovering, avloppsrensning, stopp i avloppet, Balçova, Izmir",
+  "image_alt": "Ozan Tekniks butik i Balçova, Izmir",
+  "badge": "VVS",
+  "place": "Balçova, Izmir",
+  "country": "Turkiet",
+  "tagline": "Behöver du en rörmokare i Izmir i Turkiet? Mehmet\u00a0Yağcı löser alla problem med VVS, kök, badrum och trädgård.",
+  "hours_short": "Alla dagar kl. 8–19",
+  "services_heading": "Våra tjänster",
+  "services": [
+    "VVS-installationer",
+    "Geotermisk värme",
+    "VVS-reparationer",
+    "Centralvärme",
+    "Badrumsrenovering",
+    "Köksrenovering",
+    "Avloppsrensning"
+  ],
+  "contact_heading": "Kontakt",
+  "phone_label": "Telefon",
+  "hours_note": "Du når oss alla dagar kl. 8–19 via telefon eller WhatsApp.",
+  "location_heading": "Hitta hit",
+  "map_title": "Ozan Teknik på Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Webb- och mjukvarulösningar för företag:",
+  "language_label": "Språk"
+}

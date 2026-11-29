@@ -1,0 +1,32 @@
+{
+  "name": "Italiano",
+  "og_locale": "it_IT",
+  "map_lang": "it",
+  "title": "Ozan Teknik – Idraulico | Balçova, Smirne",
+  "description": "Impianti idraulici, riscaldamento geotermico, riscaldamento autonomo, ristrutturazione di bagni e cucine, disostruzione di scarichi a Balçova, Smirne. Contattateci tutti i giorni dalle 8:00 alle 19:00.",
+  "keywords": "idraulico, impianti idraulici, riscaldamento geotermico, riparazione guasti, riscaldamento autonomo, ristrutturazione bagno, ristrutturazione cucina, disostruzione scarichi, Balçova, Smirne",
+  "image_alt": "Il negozio Ozan Teknik a Balçova, Smirne",
+  "badge": "Idraulica",
+  "place": "Balçova, Smirne",
+  "country": "Turchia",
+  "tagline": "Cercate un idraulico a Smirne, in Turchia? Il signor\u00a0Yağcı è qui per risolvere qualsiasi problema di idraulica, cucina, bagno o giardino.",
+  "hours_short": "Tutti i giorni, 8:00 – 19:00",
+  "services_heading": "I nostri servizi",
+  "services": [
+    "Impianti idraulici",
+    "Riscaldamento geotermico",
+    "Riparazione guasti idraulici",
+    "Riscaldamento autonomo",
+    "Ristrutturazione bagni",
+    "Ristrutturazione cucine",
+    "Disostruzione scarichi"
+  ],
+  "contact_heading": "Contatti",
+  "phone_label": "Telefono",
+  "hours_note": "Potete contattarci tutti i giorni dalle 8:00 alle 19:00, per telefono o su WhatsApp.",
+  "location_heading": "Dove siamo",
+  "map_title": "Ozan Teknik su Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Smirne",
+  "credit": "Soluzioni web e software per le aziende:",
+  "language_label": "Lingua"
+}

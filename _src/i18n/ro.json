@@ -1,0 +1,32 @@
+{
+  "name": "Română",
+  "og_locale": "ro_RO",
+  "map_lang": "ro",
+  "title": "Ozan Teknik – Instalator | Balçova, Izmir",
+  "description": "Instalații sanitare, încălzire geotermală, centrale termice de apartament, renovări de băi și bucătării, desfundări de canalizare în Balçova, Izmir. Ne puteți contacta zilnic, între orele 08:00 și 19:00.",
+  "keywords": "instalator, instalații sanitare, încălzire geotermală, reparații instalații, centrală termică de apartament, renovare baie, renovare bucătărie, desfundare canalizare, Balçova, Izmir",
+  "image_alt": "Magazinul Ozan Teknik din Balçova, Izmir",
+  "badge": "Instalații sanitare",
+  "place": "Balçova, Izmir",
+  "country": "Turcia",
+  "tagline": "Aveți nevoie de un instalator în Izmir, Turcia? Domnul\u00a0Yağcı vă stă la dispoziție pentru orice problemă legată de instalații sanitare, bucătărie, baie sau grădină.",
+  "hours_short": "Zilnic, 08:00 – 19:00",
+  "services_heading": "Serviciile noastre",
+  "services": [
+    "Instalații sanitare",
+    "Încălzire geotermală",
+    "Reparații la instalații sanitare",
+    "Centrale termice de apartament",
+    "Renovări de băi",
+    "Renovări de bucătării",
+    "Desfundări de canalizare"
+  ],
+  "contact_heading": "Contact",
+  "phone_label": "Telefon",
+  "hours_note": "Ne puteți contacta zilnic, între orele 08:00 și 19:00, telefonic sau pe WhatsApp.",
+  "location_heading": "Unde ne găsiți",
+  "map_title": "Ozan Teknik pe Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Soluții web și software pentru companii:",
+  "language_label": "Limbă"
+}

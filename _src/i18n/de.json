@@ -1,0 +1,32 @@
+{
+  "name": "Deutsch",
+  "og_locale": "de_DE",
+  "map_lang": "de",
+  "title": "Ozan Teknik – Sanitär & Heizung | Balçova, Izmir",
+  "description": "Sanitärinstallation, geothermische Heizung, Etagenheizung, Badsanierung und Küchenrenovierung sowie Rohr- und Kanalreinigung in Balçova, Izmir. Täglich von 8 bis 19 Uhr erreichbar.",
+  "keywords": "Klempner, Installateur, Sanitärinstallation, geothermische Heizung, Reparaturen, Etagenheizung, Badsanierung, Küchenrenovierung, Rohrreinigung, Kanalreinigung, Balçova, Izmir",
+  "image_alt": "Das Ladengeschäft von Ozan Teknik in Balçova, Izmir",
+  "badge": "Sanitär & Heizung",
+  "place": "Balçova, Izmir",
+  "country": "Türkei",
+  "tagline": "Sie brauchen einen Klempner in Izmir (Türkei)? Herr\u00a0Yağcı hilft bei allen Problemen rund um Sanitär, Küche, Bad und Garten.",
+  "hours_short": "Täglich 8–19 Uhr",
+  "services_heading": "Unsere Leistungen",
+  "services": [
+    "Sanitärinstallation",
+    "Geothermische Heizung",
+    "Sanitärreparaturen",
+    "Etagenheizung",
+    "Badsanierung",
+    "Küchenrenovierung",
+    "Rohr- und Kanalreinigung"
+  ],
+  "contact_heading": "Kontakt",
+  "phone_label": "Telefon",
+  "hours_note": "Sie erreichen uns täglich von 8 bis 19 Uhr per Telefon oder WhatsApp.",
+  "location_heading": "Anfahrt",
+  "map_title": "Ozan Teknik auf Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Web- und Softwarelösungen für Unternehmen:",
+  "language_label": "Sprache"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Dansk",
+  "og_locale": "da_DK",
+  "map_lang": "da",
+  "title": "Ozan Teknik – VVS | Balçova, Izmir",
+  "description": "VVS-installationer, geotermisk varme, centralvarme, renovering af badeværelser og køkkener samt rensning af tilstoppede afløb i Balçova, Izmir. Kontakt os alle dage kl. 8–19.",
+  "keywords": "vvs, vvs-installatør, blikkenslager, geotermisk varme, vvs-reparationer, centralvarme, badeværelsesrenovering, køkkenrenovering, tilstoppet afløb, kloakrensning, Balçova, Izmir",
+  "image_alt": "Ozan Tekniks butik i Balçova, Izmir",
+  "badge": "VVS",
+  "place": "Balçova, Izmir",
+  "country": "Tyrkiet",
+  "tagline": "Har du brug for en VVS'er i Izmir i Tyrkiet? Mehmet\u00a0Yağcı løser alle problemer med VVS, køkken, badeværelse og have.",
+  "hours_short": "Alle dage kl. 8–19",
+  "services_heading": "Vores ydelser",
+  "services": [
+    "VVS-installationer",
+    "Geotermisk varme",
+    "VVS-reparationer",
+    "Centralvarme",
+    "Badeværelsesrenovering",
+    "Køkkenrenovering",
+    "Rensning af tilstoppede afløb"
+  ],
+  "contact_heading": "Kontakt",
+  "phone_label": "Telefon",
+  "hours_note": "Du kan kontakte os alle dage kl. 8–19 på telefon eller WhatsApp.",
+  "location_heading": "Find os",
+  "map_title": "Ozan Teknik på Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Web- og softwareløsninger til virksomheder:",
+  "language_label": "Sprog"
+}

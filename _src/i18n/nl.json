@@ -1,0 +1,32 @@
+{
+  "name": "Nederlands",
+  "og_locale": "nl_NL",
+  "map_lang": "nl",
+  "title": "Ozan Teknik – Loodgieter | Balçova, Izmir",
+  "description": "Loodgieterswerk, aardwarmte, centrale verwarming, badkamer- en keukenrenovatie en rioolontstopping in Balçova, Izmir. Dagelijks bereikbaar van 08:00 tot 19:00 uur.",
+  "keywords": "loodgieter, loodgieterswerk, sanitaire installaties, aardwarmte, geothermie, storingen, centrale verwarming, badkamerrenovatie, keukenrenovatie, rioolontstopping, Balçova, Izmir",
+  "image_alt": "De winkel van Ozan Teknik in Balçova, Izmir",
+  "badge": "Loodgieter",
+  "place": "Balçova, Izmir",
+  "country": "Turkije",
+  "tagline": "Loodgieter nodig in Izmir, Turkije? De heer\u00a0Yağcı verhelpt elk probleem met uw leidingen, keuken, badkamer of tuin.",
+  "hours_short": "Dagelijks 08:00–19:00 uur",
+  "services_heading": "Onze diensten",
+  "services": [
+    "Loodgieterswerk",
+    "Aardwarmte (geothermie)",
+    "Storingen en reparaties",
+    "Centrale verwarming",
+    "Badkamerrenovatie",
+    "Keukenrenovatie",
+    "Rioolontstopping"
+  ],
+  "contact_heading": "Contact",
+  "phone_label": "Telefoon",
+  "hours_note": "U kunt ons dagelijks van 08:00 tot 19:00 uur bereiken, telefonisch of via WhatsApp.",
+  "location_heading": "Locatie",
+  "map_title": "Ozan Teknik op Google Maps",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Web- en softwareoplossingen voor bedrijven:",
+  "language_label": "Taal"
+}

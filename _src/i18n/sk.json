@@ -1,0 +1,32 @@
+{
+  "name": "Slovenčina",
+  "og_locale": "sk_SK",
+  "map_lang": "sk",
+  "title": "Ozan Teknik – Inštalatér | Balçova, Izmir",
+  "description": "Vodoinštalácie, geotermálne vykurovanie, etážové kúrenie, rekonštrukcie kúpeľní a kuchýň a čistenie upchatej kanalizácie vo štvrti Balçova v Izmire. Zastihnete nás každý deň od 8:00 do 19:00.",
+  "keywords": "inštalatér, vodoinštalatér, vodoinštalácie, geotermálne vykurovanie, opravy porúch, etážové kúrenie, rekonštrukcia kúpeľne, rekonštrukcia kuchyne, čistenie kanalizácie, upchatý odpad, Balçova, Izmir",
+  "image_alt": "Predajňa Ozan Teknik vo štvrti Balçova v Izmire",
+  "badge": "Vodoinštalácie",
+  "place": "Balçova, Izmir",
+  "country": "Turecko",
+  "tagline": "Potrebujete inštalatéra v tureckom Izmire? Pán\u00a0Yağcı vyrieši akýkoľvek problém s vodoinštaláciou, kuchyňou, kúpeľňou alebo záhradou.",
+  "hours_short": "Denne 8:00 – 19:00",
+  "services_heading": "Naše služby",
+  "services": [
+    "Vodoinštalácie",
+    "Geotermálne vykurovanie",
+    "Opravy porúch vodoinštalácie",
+    "Etážové kúrenie",
+    "Rekonštrukcie kúpeľní",
+    "Rekonštrukcie kuchýň",
+    "Čistenie upchatej kanalizácie"
+  ],
+  "contact_heading": "Kontakt",
+  "phone_label": "Telefón",
+  "hours_note": "Zastihnete nás každý deň od 8:00 do 19:00 telefonicky alebo cez WhatsApp.",
+  "location_heading": "Kde nás nájdete",
+  "map_title": "Ozan Teknik v Mapách Google",
+  "footer": "Ozan Teknik Sıhhi Tesisat – Balçova, Izmir",
+  "credit": "Webové a softvérové riešenia pre firmy:",
+  "language_label": "Jazyk"
+}
